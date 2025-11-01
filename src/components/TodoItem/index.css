@@ -1,0 +1,40 @@
+/* Write your CSS here */
+
+.listItem {
+  border-bottom: 1px solid #d7dfe9;
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titleContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.para {
+  color: #000000;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.button {
+  background-color: transparent;
+  border: 1px solid #ff0b37;
+  color: #ff0b37;
+  border-radius: 6px;
+  padding: 5px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  background-color: #ff0b37;
+  color: #ffffff;
+}
